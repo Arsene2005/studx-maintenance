@@ -1,0 +1,190 @@
+@media (max-width: 768px) {
+    .navbar .links {
+        display: none;
+    }
+
+    .burger-menu {
+        display: flex;
+    }
+
+    .navbar .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+
+    .navbar .search-btn {
+        display: none;
+    }
+
+    .navbar .profile {
+        display: none;
+    }
+
+    /* Menu déroulant */
+    .dropdown-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(50, 50, 50, 0.9);
+        backdrop-filter: blur(10px);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 20px;
+        padding: 20px;
+        transition: left 0.6s ease;
+        z-index: 1100;
+    }
+
+    .dropdown-menu.open {
+        left: 0;
+    }
+
+    .dropdown-menu a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        transition: color 0.3s;
+    }
+
+    .dropdown-menu a:hover {
+        color: red;
+    }
+
+    .dropdown-menu input {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        width: 80%;
+    }
+
+    .dropdown-menu button {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background-color: red;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    /* Button to close the dropdown */
+    .close-menu {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 30px;
+        color: white;
+        cursor: pointer;
+    }
+
+
+
+
+    /* swiper */
+    .content-wrapper .new-tag {
+
+        font-size: 10px;
+    }
+
+    /* Titre principal */
+    .content-wrapper .main-title {
+        font-size: 2rem; /* Adapté pour le responsive */
+
+        margin: 10px 0;
+    }
+
+
+    .details span {
+        font-size: 10px;
+    }
+
+    /* Description */
+    .content-wrapper .description {
+        font-size: 1rem;
+        margin: 10px 0;
+    }
+
+    /* Bouton */
+    .content-wrapper .cta {
+        padding: 10px 25px;
+    }
+    /* Cercle pour âge limite */
+    .age-limit {
+        top: 20px;
+        left: 20px;
+        margin-top: 60px;
+    }
+
+
+
+
+
+    /* Section en bas : faire une disposition en colonne */
+    .bottom-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Contenu à droite : disposition en colonne */
+    .right-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%; /* Occupe toute la largeur sur les petits écrans */
+    }
+
+    /* Titre principal : réduction de la taille de la police */
+    .right-content h2 {
+        font-size: 1.8rem; /* Réduction de la taille du titre */
+    }
+
+    /* Contenu des sections avec image et texte */
+    .content {
+        flex-direction: column; /* Mettre l'image au-dessus du texte */
+        align-items: center;
+        gap: 10px; /* Plus de séparation entre l'image et le texte */
+        margin-bottom: 20px; /* Réduire l'espace entre les sections */
+    }
+
+    .content img {
+        width: 50px; /* Réduire la taille des icônes pour les petits écrans */
+        height: auto;
+    }
+
+    .content h4 {
+        font-size: 1.2rem; /* Taille du sous-titre réduite */
+    }
+
+    .content p {
+        font-size: 1rem; /* Réduction de la taille du texte */
+    }
+
+    /* Réduction de la taille de la description */
+    .description {
+        font-size: 1rem; /* Réduire la taille du texte de la description */
+        line-height: 1.4; /* Ajuster l'espacement des lignes */
+    }
+
+    /* Ajuster les tailles des boutons */
+    .cta {
+        font-size: 1rem; /* Réduire la taille du texte du bouton */
+        padding: 10px 20px; /* Réduire le padding pour les petits écrans */
+    }
+
+    /* Image principale dans la section du bas */
+    .left-content img {
+        max-width: 100%; /* Image prend toute la largeur disponible */
+        height: auto;
+        border-radius: 10px;
+    }
+
+
+
+}

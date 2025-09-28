@@ -1,0 +1,43 @@
+/*
+
+<!-- Section en bas -->
+<div class="bottom-section">
+    <div class="left-content">
+        <img src="https://studx.fr/wp-content/uploads/2024/09/Copie-de-Yellow-Pink-500k-Subscribers-YouTube-Thumbnail-e1726333748945.png" alt="Image promotionnelle">
+    </div>
+    <div class="right-content">
+        <h2>Le meilleur choix pour une excellente expérience <u>streaming</u></h2>
+
+        <div class="content">
+            <img src="https://studx.fr/wp-content/uploads/2020/11/icon01.png" alt="Icone">
+            <div>
+                <h4>Accès en voyage</h4>
+                <p>Gardez l'accès à votre contenu de divertissement tout en parcourant le monde. Choisissez parmi nos contenus.</p>
+            </div>
+        </div>
+
+        <div class="content">
+            <img src="https://studx.fr/wp-content/uploads/2020/11/icon02.png" alt="Icone">
+            <div>
+                <h4>Diffusion sans interruption</h4>
+                <p>Pas de panne, les lectures vidéos sont fluides !</p>
+            </div>
+        </div>
+
+        <div class="content">
+            <img src="https://studx.fr/wp-content/uploads/2020/11/icon03.png" alt="Icone">
+            <div>
+                <h4>Restez en sécurité à tout moment</h4>
+                <p>Accédez et profitez en toute sécurité de votre contenu préféré, même sur le Wi-Fi public.</p>
+            </div>
+        </div>
+
+        <div class="content">
+            <img src="https://studx.fr/wp-content/uploads/2020/12/devices01.png" alt="Icone">
+            <div>
+                <h4>Contenu hebdomadaire</h4>
+                <p>Chaque semaine, et plus généralement le vendredi, la plateforme sera alimentée de nouveaux contenus. Notification par mail.</p>
+            </div>
+        </div>
+    </div>
+</div>

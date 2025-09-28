@@ -1,0 +1,409 @@
+
+        /* Configuration globale */
+        .swiper-container {
+            width: 100%;
+            height: 100vh; /* Prend toute la hauteur de l'écran */
+            position: relative;
+            background-color: rgba(0, 0, 0, 0.5); /* Fond transparent avec ombre */
+            border: 2px solid rgba(255, 255, 255, 0.5); /* Bordure transparente */
+            border-radius: 10px; /* Coins arrondis */
+            overflow: hidden; /* Empêche les éléments de déborder */
+        }
+        
+        .swiper-slide {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #000;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            z-index: 1;
+            opacity: 0.6; /* Ajout de transparence */
+        }
+
+        /* Bloc de contenu */
+        .content-wrapper {
+            position: relative;
+            z-index: 2;
+            padding: 20px;
+            max-width: 50%; /* Largeur du texte */
+            color: #fff;
+            background: rgba(0, 0, 0, 0.33); /* Fond sombre mais transparent */
+            border-radius: 10px; /* Coins arrondis */
+            left: -20%; /* Déplacer le contenu vers la gauche */
+        }
+
+        /* Tag Nouveauté */
+        .content-wrapper .new-tag {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        .content-wrapper .new-tag::before {
+            content: '';
+            display: inline-block;
+            height: 4px;
+            width: 20px;
+            background: red;
+            margin-right: 10px;
+        }
+
+        /* Titre principal */
+        .content-wrapper .main-title {
+            font-size: 3rem; /* Adapté pour le responsive */
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        /* Informations supplémentaires */
+        .content-wrapper .details {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+            margin: 10px 0;
+            flex-wrap: wrap;
+        }
+
+        .details span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.16);
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 14px;
+        }
+
+        .details span.imdb {
+            background: #ffc107;
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* Description */
+        .content-wrapper .description {
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin: 20px 0;
+            color: white; /* Texte noir pour la description */
+            font-family: 'Abel', sans-serif; /* Changer la police pour une plus fine */
+        }
+
+        /* Bouton */
+        .content-wrapper .cta {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            background: red;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        .content-wrapper .cta:hover {
+            background: darkred;
+        }
+
+        .content-wrapper a{
+            text-decoration: none;
+        }
+
+        /* Cercle pour âge limite */
+        .age-limit {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: #28a745;
+            color: #fff;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            font-weight: bold;
+            margin-top: 80px;
+        }
+
+        /* Section à ajouter */
+        .bottom-section {
+            display: flex;
+            justify-content: space-between;
+            padding: 40px;
+            background-color: #f4f4f4;
+        }
+
+        .bottom-section .left-content img {
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .bottom-section .right-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 80%;
+        }
+
+        .right-content h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+            color: black; /* Texte noir pour le titre */
+            font-family: "Yu Gothic UI", "Noto Sans", "Segoe UI", sans-serif ; /* Changer la police */
+        }
+
+        .content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .content img {
+            width: 60px;
+            height: auto;
+        }
+
+        .content h4 {
+            font-size: 20px;
+            margin: 0;
+            color: black; /* Texte noir pour le sous-titre */
+            font-family: "Yu Gothic UI", "Noto Sans", "Segoe UI", sans-serif ; /* Changer la police pour une plus fine */
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 18px;
+            margin: 0;
+            color: black; /* Texte noir pour le paragraphe */
+            font-family: "Yu Gothic UI", "Noto Sans", "Segoe UI", sans-serif ; /* Changer la police pour une plus fine */
+        }
+
+
+        
+/* Styles spécifiques à la page médiathèque */
+.page-mediatheque {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+  
+.page-mediatheque .part2_page1-genre-section {
+    margin: 30px 0;
+}
+  
+.page-mediatheque .part2_page1-genre-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #222;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+  
+.page-mediatheque .part2_page1-media-row {
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 20px 30px;
+    scrollbar-width: thin;
+    scrollbar-color: #ccc transparent;
+}
+  
+.page-mediatheque .part2_page1-media-row::-webkit-scrollbar {
+    height: 8px;
+}
+  
+.page-mediatheque .part2_page1-media-row::-webkit-scrollbar-thumb {
+    background-color: #bbb;
+    border-radius: 10px;
+}
+  
+.page-mediatheque .part2_page1-media-item {
+    position: relative;
+    width: 240px;
+    height: 350px;
+    flex: 0 0 auto;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s, box-shadow 0.4s ease-in-out;
+    background-color: #000;
+}
+  
+.page-mediatheque .part2_page1-media-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+  
+.page-mediatheque .part2_page1-media-item:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+  
+.page-mediatheque .part2_page1-media-details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgb(0, 0, 0));
+    color: #fff;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.4s, transform 0.4s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+  
+.page-mediatheque .part2_page1-media-item:hover .part2_page1-media-details {
+    opacity: 1;
+    transform: translateY(0);
+}
+  
+.page-mediatheque .part2_page1-media-details h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+  
+.page-mediatheque .part2_page1-media-details p {
+    font-size: 14px;
+    color: #ddd;
+    margin: 0;
+}
+  
+.page-mediatheque .part2_page1-info {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+  
+.page-mediatheque .part2_page1-age-limit,
+.page-mediatheque .part2_page1-episodes,
+.page-mediatheque .part2_page1-hd-badge,
+.page-mediatheque .part2_page1-realese-date {
+    background-color: #444;
+    padding: 3px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+  
+.page-mediatheque .part2_page1-hd-badge {
+    color: #ccc;
+}
+  
+.page-mediatheque .part2_page1-actions {
+    display: flex;
+    gap: 15px;
+}
+  
+.page-mediatheque .part2_page1-add-button,
+.page-mediatheque .part2_page1-like-button,
+.page-mediatheque .part2_page1-more-button {
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.page-mediatheque .part2_page1-play-button{
+    padding-bottom: 2px;
+    padding-left: 3px;
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.part2_page1-actions a{
+    text-decoration: none;
+}
+  
+.page-mediatheque .part2_page1-play-button:hover,
+.page-mediatheque .part2_page1-add-button:hover,
+.page-mediatheque .part2_page1-like-button:hover,
+.page-mediatheque .part2_page1-more-button:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    transform: scale(1.1);
+}
+
+.page-mediatheque .part2_page1-category-action {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* .page-mediatheque .part2_page1-category-button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.page-mediatheque .part2_page1-category-button:hover {
+  background-color: #444;
+  transform: scale(1.05);
+} */
+
+  
+@media (max-width: 768px) {
+    .page-mediatheque .part2_page1-media-item {
+      width: 180px;
+      height: 270px;
+    }
+  
+    .page-mediatheque .part2_page1-genre-title {
+      font-size: 20px;
+    }
+  
+    .page-mediatheque .part2_page1-media-row {
+      gap: 15px;
+    }
+}
+
+.part2_page1-add-button.added {
+    background-color: #4CAF50; /* Vert pour "ajouté" */
+}
+
+  
